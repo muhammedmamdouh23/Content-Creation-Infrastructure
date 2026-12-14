@@ -1,0 +1,39 @@
+# ملفات النظام
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+
+# ملفات مؤقتة
+*.tmp
+*.log
+*.bak
+
+# ملفات وسائط كبيرة — تتخزن محليًا مش في Git
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.onnx
+*.gguf
+*.safetensors
+*.ckpt
+
+# مشاريع المحتوى: الوسائط بتفضل على الجهاز
+projects/*/audio/
+projects/*/images/
+projects/*/output/
+projects/*/subtitles/*.ass
